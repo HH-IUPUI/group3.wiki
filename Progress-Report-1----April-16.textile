@@ -1,5 +1,15 @@
 Welcome to the group3 wiki!
 
-•In a few sentences, mention the progress your group has made on the website project (content or code).
-•In a few sentences, describe any problems you have –or have overcome.
-•Mention anything else you want to highlight or share.
+In a few sentences, mention the progress your group has made on the website project (content or code).
+* Our group worked on and completed the website design for three different viewport sizes using Figma
+* In the process of compiling our content, images, and audio files into GitHub
+* Added partial HTML code, CSS style sheets, and javascript files into GitHub
+
+In a few sentences, describe any problems you have –or have overcome.
+* Trying to acquire the necessary skills to implement our envisioned design
+* Trying to wrangle the code to suit our vision
+* The use of GitHub to pool our different tasks and code together to gain a unified workspace which improved our connectivity and progress
+* Too much to do and too little time
+
+Mention anything else you want to highlight or share.
+The collaboration is a positive influence helping each of us learn from each other as well as improving on our strengths and addressing our weak points. It also provided support which is very critical in a project during this challenging time.
