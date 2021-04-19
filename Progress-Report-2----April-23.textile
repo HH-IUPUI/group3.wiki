@@ -1,3 +1,15 @@
-•In a few sentences, mention the progress your group has made on the web site project (content or code).
-•In a few sentences, describe any problems you have –or have overcome.
-•Mention anything else you want to highlight or share.
+In a few sentences, mention the progress your group has made on the website project (content or code).
+* In the process of compiling our content, images, and audio files into GitHub
+* Added partial HTML code, CSS style sheets, and javascript files into GitHub
+* Created a group logo using Canva
+* Working on a different map style
+
+In a few sentences, describe any problems you have –or have overcome.
+* Improving the acquired skills to implement our envisioned design
+* Wrangling the code is still in process
+* GitHub collaboration definitely useful to modify the code and see immediate results, but does have a time lag/cache issue
+* Too much to do and too little time
+
+Mention anything else you want to highlight or share.
+The collaboration still improves our overall learning, even in the skills that might otherwise not be an individual student's forte. The mastering of these collaboration tools will definitely come in handy for future projects both in school and at work.
+
