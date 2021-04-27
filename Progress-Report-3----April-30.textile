@@ -1,17 +1,18 @@
 In a few sentences, mention the progress your group has made on the website project (content or code).
-* In the process of compiling our content, images, and audio files into GitHub
-* Added partial HTML code, CSS style sheets, and javascript files into GitHub
-* Created a group logo using Canva
-* Working on a different map style
-* Discussed Jakob Nielsen's 10 Usability Heuristics for User Interface Design
+* In the process of compiling and modifying our images, and audio files into GitHub
+* Making modifications to the HTML code, CSS style sheets, and javascript files into GitHub
+* Testing the code on different viewports
+* Modifying the group logo using Canva
+* Optimizing the SVG map for the diversity page
+* Discussing how different aspects of our website fall under Jakob Nielsen's 10 Usability Heuristics for User Interface Design
 
 In a few sentences, describe any problems you have –or have overcome.
-* Improving the acquired skills to implement our envisioned design
-* Wrangling the code is still in process
+* Constantly improving our acquired skills to implement the envisioned design
+* Multiple obstacles in trying to maneuver the different elements on the page into different layouts for the different viewport sizes
+* Working around skill and time limitations
 * GitHub collaboration definitely useful to modify the code and see immediate results, but does have a time lag/cache issue
 * Too much to do and too little time
 
 Mention anything else you want to highlight or share.
-The collaboration still improves our overall learning, even in the skills that might otherwise not be an individual student's forte. The mastering of these collaboration tools will definitely come in handy for future projects both in school and at work. 
-Working as a group provides us with co-dependent responsibility which motivates us to work more efficiently than when we would work alone.
+This opportunity has definitely provided each of us a way to expand/build on our preexisting skills and acquire new ones. The collaboration and ability to combine our global perspectives has added to our everyday experience and expanded our horizons. It was also a wonderful chance to establish these global connections.
 
