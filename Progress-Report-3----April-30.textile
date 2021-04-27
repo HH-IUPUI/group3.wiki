@@ -3,7 +3,7 @@ In a few sentences, mention the progress your group has made on the website proj
 * Added partial HTML code, CSS style sheets, and javascript files into GitHub
 * Created a group logo using Canva
 * Working on a different map style
-* Working on Jakob Nielsen's 10 Usability Heuristics for User Interface Design
+* Discussed Jakob Nielsen's 10 Usability Heuristics for User Interface Design
 
 In a few sentences, describe any problems you have –or have overcome.
 * Improving the acquired skills to implement our envisioned design
